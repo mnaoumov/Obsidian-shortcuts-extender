@@ -1,4 +1,4 @@
-import { Editor, Plugin } from "obsidian";
+import { Editor, Hotkey, Plugin } from "obsidian";
 
 // Полный диапазон строк, с которым работают многострочные команды.
 //
@@ -29,7 +29,7 @@ type TextCommandDefinition = {
 	name: string;
 	insert: string;
 	wrapWith?: { opening: string; closing: string };
-	hotkeys?: { modifiers: string[]; key: string }[];
+	hotkeys?: Hotkey[];
 };
 
 const SIMPLE_TEXT_COMMANDS: TextCommandDefinition[] = [
